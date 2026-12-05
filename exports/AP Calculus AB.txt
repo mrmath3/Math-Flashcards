@@ -1,0 +1,97 @@
+#separator:tab
+#html:true
+"\(\lim_{x \to \#} f(x) = \frac{0}{0}:\)"	factor, cancel, plug in
+Horizontal Asymptote:	\(\lim_{x \to \pm\infty}\)
+\(\lim_{x \to \pm\infty} \frac{\text{TOP}}{\text{bot}} =\)	DNE
+\(\lim_{x \to \pm\infty} \frac{\text{top}}{\text{BOT}} =\)	0
+\(\lim_{x \to \pm\infty} \frac{\text{top}}{\text{bot}} =\)	magic fraction
+Types of discontinuities:	holes, gaps, VAs, ends
+Continuity Test:	\(\lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = f(a)\)<br>&nbsp; &nbsp; &nbsp;left&nbsp; &nbsp; &nbsp; =&nbsp; &nbsp; &nbsp;right&nbsp; &nbsp; &nbsp;= height
+IVT:	If continuous, proves heights
+EVT:	If continuous &amp; closed, proves min &amp; max
+Not Differentiable:	discontinuous, sharp corners, vertical tangents
+MVT:	If differentiable, proves slopes
+MVT formula:	\(f'(c) = \frac{f(b) - f(a)}{b - a}\)<br>Tangent slope = Average slope
+\(\frac{d}{dx} ax^n \text{ (power house):}\)	\(n \cdot ax^{n-1}\)
+Chain rule:	d-outer · d-inner
+\(\frac{d}{dx} e^x \text{ (e house):}\)	\(e^x\)
+\(\frac{d}{dx} \ln(x) \text{ (log house):}\)	\(\frac{1}{x}\)
+\(\frac{d}{dx} \sin(x):\)	\(\cos(x)\)
+\(\frac{d}{dx} \cos(x):\)	\(-\sin(x)\)
+\(\frac{d}{dx} \tan(x):\)	\(\sec^2(x)\)
+Differentiability Test:	\(\lim_{x \to a^-} f'(x) = \lim_{x \to a^+} f'(x) = f'(a)\)<br>&nbsp;left slope&nbsp; = right slope = tangent slope
+\(\lim_{h \to 0}:\)	Hotbox
+Product Rule:	1d2 + 2d1
+Quotient Rule:	\(\frac{\text{lo} \cdot \text{dhi} - \text{hi} \cdot \text{dlo}}{\text{lo}^2}\)
+\(f\text{-inc:}\)	\(f' &gt; 0\)
+\(f\text{-dec:}\)	\(f' &lt; 0\)
+\(f\text{-CV:}\)	\(f' = 0 \text{ or } f' \text{ DNE}\)
+\(f\text{-rel-ext:}\)	\(f' \text{ sign change}\)
+\(f\text{-rel-max:}\)	\(f': + \to -\)
+\(f\text{-rel-min:}\)	\(f': - \to +\)
+\(f\text{-con-up:}\)	\(f'' &gt; 0\)
+\(f\text{-con-down:}\)	\(f'' &lt; 0\)
+\(f\text{-IP:}\)	\(f'' \text{ sign change}\)
+tangent line equation:	\(y - \square = \square(x - \square)\)<br>&nbsp; &nbsp; &nbsp;f(x)&nbsp; &nbsp;f'(x)&nbsp; &nbsp; &nbsp; x
+overestimate:	\(f'' &lt; 0\)
+underestimate:	\(f'' &gt; 0\)
+\(\frac{d}{dx} y =\)	\(y'\)
+\(\frac{d}{dx} y^2 =\)	\(2yy'\)
+\(\frac{d}{dx} xy =\)	\(xy' + y\)
+"A&#x27; ="	\(A' = 2\pi r r' = C' r\)
+Circumference =	\(2\pi r\)
+Area of Circle =	\(\pi r^2\)
+Pythagorean Theorem:	\(a^2 + b^2 = c^2\)
+\(\int \text{ power house:}\)	add one, divide down + C
+\(\text{For } \int \text{, always check:}\)	taxman
+\(\int x^{-1}:\)	\(\ln| x |+C\)
+\(\int e \text{ house:}\)	stays the same + C
+\(\int \sin:\)	\(-\cos+ C\)
+\(\int \cos:\)	\(\sin+C\)
+\(\int \sec^2:\)	\(\tan+C\)
+\(\int_a^b f'(x):\)	\(f(b) - f(a)\)
+\(\int \text{ graph:}\)	area
+\(\int \text{ piecewise:}\)	break at suspect
+"\(\int_a^b \#:\)"	"\((b - a) \cdot \#\)"
+\(\int_a^a f(x):\)	\(0\)
+\(\int k \cdot f(x):\)	\(k \cdot \int f(x)\)
+\(\int f(x) + g(x):\)	\(\int f(x) + \int g(x)\)
+\(\int_b^a f(x):\)	\(-\int_a^b f(x)\)
+\(\int_a^c f(x) + \int_c^b f(x):\)	\(\int_a^b f(x)\)
+"""particular solution"":"	separate, integrate, evaluate, (optional: isolate)
+\(\frac{d}{dx} \text{(position):}\)	\(v\)
+\(\frac{d}{dx} \text{(velocity):}\)	\(a\)
+\(\int \text{ acceleration:}\)	\(v\)
+\(\int \text{ velocity:}\)	position
+total change in position over [a, b]:	\(\int_a^b v\)
+average velocity over [a, b]:	\(\frac{\int_a^b v}{b - a} \text{ or } \frac{\Delta \text{position}}{\Delta \text{time}}\)
+at rest:	\(v = 0\)
+moving right / up:	\(v &gt; 0\)
+moving left / down:	\(v &lt; 0\)
+change in direction:	\(v \text{ sign change}\)
+end position:	\(\text{start} + \text{change}\)
+values to check for max / min questions:	start, rel-exts, end
+speed:	\(|v(t)|\)
+speed increasing:	\(v \text{ and } a \text{ same sign}\)
+speed decreasing:	\(v \text{ and } a \text{ different signs}\)
+total distance traveled over [a, b]:	\(\int_a^b |v|\)
+\(\square \text{ increasing or decreasing?}\)	\(\text{Derivative of } \square\)
+rate:	\(f' \text{ (units / time)}\)
+total change over [a, b]:	\(\int_a^b f' \text{ (units)}\)
+final (end) amount:	\(\text{start} + \text{change} = \text{end}\)
+Given a (+) rate and (−) rate equation:	\(\text{total rate} = (+) - (-)\)
+max/min:	\(\text{table with start} + \text{change} = \text{end}\)
+"Estimate f&#x27;(b):"	\(\frac{f(c) - f(a)}{c - a}\)
+\(\text{What does} \int_a^b f'(x)\,dx \text{ mean?}\)	Total change in f in units from a to b units
+Left Riemann Sum:	\((b - a) \cdot f(a) + (c - b) \cdot f(b)+\dots\)
+Right Riemann Sum:	\((b - a) \cdot f(b) + (c - b) \cdot f(c)+\dots\)
+Midpoint Riemann Sum:	\((c - a) \cdot f(b)+\dots\)
+Trapezoidal Riemann Sum:	\((b - a) \cdot \text{avg}[f(a)\ \&amp;\ f(b)] + (c - b) \cdot \text{avg}[f(b)\ \&amp;\ f(c)]+\dots\)
+\(\text{What does }\frac{1}{b-a} \int_a^b f'(x)\,dx\text{ mean?}\)	Average f'(x) in units, from a to b units
+"\(\frac{d}{dx} \int_{\#}^{x} f(t)\,dt =\)"	\(f(x)\)
+"\(\frac{d}{dx} \int_{\#}^{x^2} f(t)\,dt =\)"	\(f(x^2) \cdot 2x\)
+Area of the shaded region (left/right split):	\(\int_a^b \text{left} + \int_b^c \text{right}\)
+Area of the shaded region (top/bottom):	\(\int_a^b \text{top} - \text{bot}\)
+Volume of square cross section:	\(\int (\text{top} - \text{bot})^2\)
+Volume rotated around x-axis:	\(\pi \int (\text{outer})^2 - (\text{inner})^2\)
+Volume rotated around&nbsp;\(y=k\)	\(\pi \int (\text{outer} - k)^2 - (\text{inner} - k)^2\)

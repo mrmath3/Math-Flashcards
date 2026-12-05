@@ -1,0 +1,24 @@
+appc312_01,trig identities,\(\sin^2(\theta) + \cos^2(\theta)\) = {{c1::\(1\)}}
+appc312_02,trig identities,\(1\) = {{c1::\(\sin^2(\theta) + \cos^2(\theta)\)}}
+appc312_03,trig identities,\(1 + \tan^2(\theta)\) = {{c1::\(\sec^2(\theta)\)}}
+appc312_04,trig identities,\(\sec^2(\theta)\) = {{c1::\(1 + \tan^2(\theta)\)}}
+appc312_05,trig identities,\(1 + \cot^2(\theta)\) = {{c1::\(\csc^2(\theta)\)}}
+appc312_06,trig identities,\(\csc^2(\theta)\) = {{c1::\(1 + \cot^2(\theta)\)}}
+appc312_07,trig identities,\(\cos^{-1}(x)\) = {{c1::\(\sin^{-1}\left(\sqrt{1 - x^2}\right)\)}}
+appc312_08,trig identities,\(\sin^{-1}\left(\sqrt{1 - x^2}\right)\) = {{c1::\(\cos^{-1}(x)\)}}
+appc312_09,trig identities,\(\sin^{-1}(x)\) = {{c1::\(\cos^{-1}\left(\sqrt{1 - x^2}\right)\)}}
+appc312_10,trig identities,\(\cos^{-1}\left(\sqrt{1 - x^2}\right)\) = {{c1::\(\sin^{-1}(x)\)}}
+appc312_11,trig identities,\(\sin(a + b)\) = {{c1::\(\sin(a)\cos(b) + \cos(a)\sin(b)\)}}
+appc312_12,trig identities,\(\sin(a)\cos(b) + \cos(a)\sin(b)\) = {{c1::\(\sin(a + b)\)}}
+appc312_13,trig identities,\(\sin(a - b)\) = {{c1::\(\sin(a)\cos(b) - \cos(a)\sin(b)\)}}
+appc312_14,trig identities,\(\sin(a)\cos(b) - \cos(a)\sin(b)\) = {{c1::\(\sin(a - b)\)}}
+appc312_15,trig identities,\(\cos(a + b)\) = {{c1::\(\cos(a)\cos(b) - \sin(a)\sin(b)\)}}
+appc312_16,trig identities,\(\cos(a)\cos(b) - \sin(a)\sin(b)\) = {{c1::\(\cos(a + b)\)}}
+appc312_17,trig identities,\(\cos(a - b)\) = {{c1::\(\cos(a)\cos(b) + \sin(a)\sin(b)\)}}
+appc312_18,trig identities,\(\cos(a)\cos(b) + \sin(a)\sin(b)\) = {{c1::\(\cos(a - b)\)}}
+appc312_19,trig identities,\(\sin(2\theta)\) = {{c1::\(2\sin(\theta)\cos(\theta)\)}}
+appc312_20,trig identities,\(2\sin(\theta)\cos(\theta)\) = {{c1::\(\sin(2\theta)\)}}
+appc312_21,trig identities,\(\cos(2\theta)\) = {{c1::\(\cos^2(\theta) - \sin^2(\theta)=2\cos^2(\theta) - 1=1 - 2\sin^2(\theta)\)}}
+appc312_22,trig identities,\(\cos^2(\theta) - \sin^2(\theta)\) = {{c1::\(\cos(2\theta)\)}}
+appc312_24,trig identities,\(2\cos^2(\theta) - 1\) = {{c1::\(\cos(2\theta)\)}}
+appc312_26,trig identities,\(1 - 2\sin^2(\theta)\) = {{c1::\(\cos(2\theta)\)}}

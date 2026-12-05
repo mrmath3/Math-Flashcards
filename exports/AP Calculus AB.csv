@@ -1,0 +1,95 @@
+APC-001,AP Calculus AB,\(\lim_{x \to \#} f(x) = \frac{0}{0}:\),"factor, cancel, plug in"
+APC-002,AP Calculus AB,Horizontal Asymptote:,\(\lim_{x \to \pm\infty}\)
+APC-003,AP Calculus AB,\(\lim_{x \to \pm\infty} \frac{\text{TOP}}{\text{bot}} =\),DNE
+APC-004,AP Calculus AB,\(\lim_{x \to \pm\infty} \frac{\text{top}}{\text{BOT}} =\),0
+APC-005,AP Calculus AB,\(\lim_{x \to \pm\infty} \frac{\text{top}}{\text{bot}} =\),magic fraction
+APC-006,AP Calculus AB,Types of discontinuities:,"holes, gaps, VAs, ends"
+APC-007,AP Calculus AB,Continuity Test:,\(\lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = f(a)\)
+APC-008,AP Calculus AB,IVT:,"If continuous, proves heights"
+APC-009,AP Calculus AB,EVT:,"If continuous & closed, proves min & max"
+APC-010,AP Calculus AB,Not Differentiable:,"discontinuous, sharp corners, vertical tangents"
+APC-011,AP Calculus AB,MVT:,"If differentiable, proves slopes"
+APC-012,AP Calculus AB,MVT formula:,\(f'(c) = \frac{f(b) - f(a)}{b - a}\)
+APC-013,AP Calculus AB,\(\frac{d}{dx} ax^n \text{ (power house):}\),\(n \cdot ax^{n-1}\)
+APC-014,AP Calculus AB,Chain rule:,d-outer · d-inner
+APC-015,AP Calculus AB,\(\frac{d}{dx} e^x \text{ (e house):}\),\(e^x\)
+APC-016,AP Calculus AB,\(\frac{d}{dx} \ln(x) \text{ (log house):}\),\(\frac{1}{x}\)
+APC-017,AP Calculus AB,\(\frac{d}{dx} \sin(x):\),\(\cos(x)\)
+APC-018,AP Calculus AB,\(\frac{d}{dx} \cos(x):\),\(-\sin(x)\)
+APC-019,AP Calculus AB,\(\frac{d}{dx} \tan(x):\),\(\sec^2(x)\)
+APC-020,AP Calculus AB,Differentiability Test:,\(\lim_{x \to a^-} f\'(x) = \lim_{x \to a^+} f\'(x) = f\'(a)\)
+APC-021,AP Calculus AB,\(\lim_{h \to 0}:\),Hotbox
+APC-022,AP Calculus AB,Product Rule:,1d2 + 2d1
+APC-023,AP Calculus AB,Quotient Rule:,\(\frac{\text{lo} \cdot \text{dhi} - \text{hi} \cdot \text{dlo}}{\text{lo}^2}\)
+APC-024,AP Calculus AB,\(f\text{-inc:}\),\(f' > 0\)
+APC-025,AP Calculus AB,\(f\text{-dec:}\),\(f' < 0\)
+APC-026,AP Calculus AB,\(f\text{-CV:}\),\(f' = 0 \text{ or } f' \text{ DNE}\)
+APC-027,AP Calculus AB,\(f\text{-rel-ext:}\),\(f' \text{ sign change}\)
+APC-028,AP Calculus AB,\(f\text{-rel-max:}\),\(f': + \to -\)
+APC-029,AP Calculus AB,\(f\text{-rel-min:}\),\(f': - \to +\)
+APC-030,AP Calculus AB,\(f\text{-con-up:}\),\(f'' > 0\)
+APC-031,AP Calculus AB,\(f\text{-con-down:}\),\(f'' < 0\)
+APC-032,AP Calculus AB,\(f\text{-IP:}\),\(f'' \text{ sign change}\)
+APC-033,AP Calculus AB,tangent line equation:,\(y - \square = \square(x - \square)\)
+APC-034,AP Calculus AB,overestimate:,\(f'' < 0\)
+APC-035,AP Calculus AB,underestimate:,\(f'' > 0\)
+APC-036,AP Calculus AB,\(\frac{d}{dx} y =\),\(y'\)
+APC-037,AP Calculus AB,\(\frac{d}{dx} y^2 =\),\(2yy'\)
+APC-038,AP Calculus AB,\(\frac{d}{dx} xy =\),\(xy' + y\)
+APC-039,AP Calculus AB,A' =,\(A' = 2\pi r r' = C' r\)
+APC-040,AP Calculus AB,Circumference =,\(2\pi r\)
+APC-041,AP Calculus AB,Area of Circle =,\(\pi r^2\)
+APC-042,AP Calculus AB,Pythagorean Theorem:,\(a^2 + b^2 = c^2\)
+APC-043,AP Calculus AB,\(\int \text{ power house:}\),"add one, divide down"
+APC-044,AP Calculus AB,"\(\text{For } \int \text{, always check:}\)",taxman
+APC-045,AP Calculus AB,\(\int x^{-1}:\),"\(\ln| \, |\)"
+APC-046,AP Calculus AB,\(\int e \text{ house:}\),stays the same
+APC-047,AP Calculus AB,\(\int \sin:\),\(-\cos\)
+APC-048,AP Calculus AB,\(\int \cos:\),\(\sin\)
+APC-049,AP Calculus AB,\(\int \sec^2:\),\(\tan\)
+APC-050,AP Calculus AB,\(\int_a^b f\'(x):\),\(f(b) - f(a)\)
+APC-051,AP Calculus AB,\(\int \text{ graph:}\),area
+APC-052,AP Calculus AB,\(\int \text{ piecewise:}\),break at suspect
+APC-053,AP Calculus AB,\(\int_a^b \#:\),\((b - a) \cdot \#\)
+APC-054,AP Calculus AB,\(\int_a^a f(x):\),\(0\)
+APC-055,AP Calculus AB,\(\int k \cdot f(x):\),\(k \cdot \int f(x)\)
+APC-056,AP Calculus AB,\(\int f(x) + g(x):\),\(\int f(x) + \int g(x)\)
+APC-057,AP Calculus AB,\(\int_b^a f(x):\),\(-\int_a^b f(x)\)
+APC-058,AP Calculus AB,\(\int_a^c f(x) + \int_c^b f(x):\),\(\int_a^b f(x)\)
+APC-059,AP Calculus AB,"""particular solution"":","separate, integrate, evaluate"
+APC-060,AP Calculus AB,\(\frac{d}{dx} \text{(position):}\),\(v\)
+APC-061,AP Calculus AB,\(\frac{d}{dx} \text{(velocity):}\),\(a\)
+APC-062,AP Calculus AB,\(\int \text{ acceleration:}\),\(v\)
+APC-063,AP Calculus AB,\(\int \text{ velocity:}\),position
+APC-064,AP Calculus AB,"total change in position over [a, b]:",\(\int_a^b v\)
+APC-065,AP Calculus AB,"average velocity over [a, b]:",\(\frac{\int_a^b v}{b - a} \text{ or } \frac{\Delta \text{position}}{\Delta \text{time}}\)
+APC-066,AP Calculus AB,at rest:,\(v = 0\)
+APC-067,AP Calculus AB,moving right / up:,\(v > 0\)
+APC-068,AP Calculus AB,moving left / down:,\(v < 0\)
+APC-069,AP Calculus AB,change in direction:,\(v \text{ sign change}\)
+APC-070,AP Calculus AB,end position:,\(\text{start} + \text{change}\)
+APC-071,AP Calculus AB,values to check for max / min questions:,"start, rel-exts, end"
+APC-072,AP Calculus AB,speed:,\(|v(t)|\)
+APC-073,AP Calculus AB,speed increasing:,\(v \text{ and } a \text{ same sign}\)
+APC-074,AP Calculus AB,speed decreasing:,\(v \text{ and } a \text{ different signs}\)
+APC-075,AP Calculus AB,"total distance traveled over [a, b]:",\(\int_a^b |v|\)
+APC-076,AP Calculus AB,\(\square \text{ increasing or decreasing?}\),\(\text{Derivative of } \square\)
+APC-077,AP Calculus AB,rate:,\(f' \text{ (units / time)}\)
+APC-078,AP Calculus AB,"total change over [a, b]:",\(\int_a^b f' \text{ (units)}\)
+APC-079,AP Calculus AB,final amount:,\(\text{start} + \text{change} = \text{end}\)
+APC-080,AP Calculus AB,Given a (+) rate and (−) rate:,\(\text{total rate} = (+) - (-)\)
+APC-081,AP Calculus AB,max/min:,\(\text{table with start} + \text{change} = \text{end}\)
+APC-082,AP Calculus AB,Estimate f'(b):,\(\frac{f(c) - f(a)}{c - a}\)
+APC-083,AP Calculus AB,"\(What does \int_a^b f'(x)\,dx mean?\)",Total change in f in units from a to b units
+APC-084,AP Calculus AB,Left Riemann Sum:,\((b - a) \cdot f(a) + (c - b) \cdot f(b)\)
+APC-085,AP Calculus AB,Right Riemann Sum:,\((b - a) \cdot f(b) + (c - b) \cdot f(c)\)
+APC-086,AP Calculus AB,Midpoint Riemann Sum:,\((c - a) \cdot f(b)\)
+APC-087,AP Calculus AB,Trapezoidal Riemann Sum:,\((b - a) \cdot \text{avg}[f(a)\ \&\ f(b)] + (c - b) \cdot \text{avg}[f(b)\ \&\ f(c)]\)
+APC-088,AP Calculus AB,"\(What does \frac{1}{b-a} \int_a^b f'(x)\,dx mean?\)","Average f'(x) in units, from a to b units"
+APC-089,AP Calculus AB,"\(\frac{d}{dx} \int_{\#}^{x} f(t)\,dt =\)",\(f(x)\)
+APC-090,AP Calculus AB,"\(\frac{d}{dx} \int_{\#}^{x^2} f(t)\,dt =\)",\(f(x^2) \cdot 2x\)
+APC-091,AP Calculus AB,Area of the shaded region (left/right split):,\(\int_a^b \text{left} + \int_b^c \text{right}\)
+APC-092,AP Calculus AB,Area of the shaded region (top/bottom):,\(\int_a^b \text{top} - \text{bot}\)
+APC-093,AP Calculus AB,Volume of square cross section:,\(\int (\text{top} - \text{bot})^2\)
+APC-094,AP Calculus AB,Volume rotated around x-axis:,\(\pi \int (\text{outer})^2 - (\text{inner})^2\)
+APC-095,AP Calculus AB,Volume rotated around y=k,\(\pi \int (\text{outer} - k)^2 - (\text{inner} - k)^2\)
